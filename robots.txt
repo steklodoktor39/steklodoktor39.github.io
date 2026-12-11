@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://steklodoktor39.ru/sitemap.xml
